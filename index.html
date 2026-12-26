@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thorpeland Photography — Thorpe Griner | Fine Art Landscapes, Infrared &amp; Light Painting</title>
+  <meta name="description" content="Fine art photography portfolio of Thorpe Griner (Thorpeland Photography). Dramatic Southwest landscapes, false-color infrared, storm chases, and long-exposure light painting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Thorpeland Photography Home">
+        <span>Thorpeland</span>
+        <span class="brand-sub">Photography</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" aria-current="page">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Showcase -->
+    <section class="hero" aria-label="Featured Portfolio Showcase">
+      <div class="hero-slides" id="hero-slides">
+        <figure class="hero-slide is-active">
+          <img
+            src="assets/images/hero-cover.jpg"
+            alt="The BIG View — Monument Valley red-rock buttes and mesas under a sweeping desert sky"
+            fetchpriority="high"
+            width="2048"
+            height="1365"
+          >
+        </figure>
+        <figure class="hero-slide">
+          <img
+            src="assets/web/full/arizona-storms.jpg"
+            alt="Arizona Storms — Cloud-to-ground lightning strike over desert badlands at dusk"
+            fetchpriority="low"
+            loading="lazy"
+            width="2200"
+            height="1347"
+          >
+        </figure>
+        <figure class="hero-slide">
+          <img
+            src="assets/web/full/oxbow-bend.jpg"
+            alt="Oxbow Bend Reflections — Mount Moran mirrored in the Snake River at sunrise"
+            fetchpriority="low"
+            loading="lazy"
+            width="2200"
+            height="1467"
+          >
+        </figure>
+        <figure class="hero-slide">
+          <img
+            src="assets/web/full/prada-marfa.jpg"
+            alt="Prada Marfa at Twilight — Illuminated desert installation beneath dusk storm clouds"
+            fetchpriority="low"
+            loading="lazy"
+            width="2200"
+            height="1467"
+          >
+        </figure>
+        <figure class="hero-slide">
+          <img
+            src="assets/web/full/lower-antelope-ribbons.jpg"
+            alt="Lower Antelope Ribbons — Interlocking waves of magenta, crimson, and gold sandstone"
+            fetchpriority="low"
+            loading="lazy"
+            width="2200"
+            height="1464"
+          >
+        </figure>
+        <figure class="hero-slide">
+          <img
+            src="assets/web/full/mesa-arch-overlook.jpg"
+            alt="Mesa Arch Overlook — Sunrise glow illuminating Mesa Arch above Canyonlands"
+            fetchpriority="low"
+            loading="lazy"
+            width="2200"
+            height="1467"
+          >
+        </figure>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">Denton, Texas &middot; Fine Art Photography</span>
+          <h1 class="display-title hero-title">
+            Chasing <em>Light,</em><br>Storms &amp; Silence.
+          </h1>
+          <p class="hero-subtitle">
+            The curated portfolio of photographer Thorpe Griner — spanning sweeping American Southwest vistas, surreal false-color infrared worlds, electric storm chases, and theatrical long-exposure light painting.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="btn btn-primary">Explore Gallery</a>
+            <a href="contact.html" class="btn btn-ghost">Commission &amp; Prints</a>
+          </div>
+        </div>
+
+        <div class="hero-controls">
+          <div class="hero-meta-caption" aria-live="polite">
+            <div class="slide-genre" id="hero-genre">Southwest Landscape</div>
+            <p class="slide-title" id="hero-title">The BIG View</p>
+          </div>
+          <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Select featured photograph"></div>
+          <div class="hero-nav-row">
+            <button type="button" class="icon-btn" id="hero-prev" aria-label="Previous featured photograph">&larr;</button>
+            <button type="button" class="icon-btn" id="hero-pause" aria-label="Pause slideshow" aria-pressed="false">&#10074;&#10074;</button>
+            <button type="button" class="icon-btn" id="hero-next" aria-label="Next featured photograph">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore by Genre -->
+    <section class="section-pad" aria-labelledby="genres-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Collections</span>
+            <h2 id="genres-heading">Explore by Genre</h2>
+          </div>
+          <p class="section-lead">
+            Select a discipline below to jump directly into its curated series — from quiet white-sand horizons to fire-lit night portraiture.
+          </p>
+        </div>
+
+        <div class="genre-strip" id="genre-strip"></div>
+      </div>
+    </section>
+
+    <!-- Main Portfolio Gallery -->
+    <section class="section-pad gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Selected Works</span>
+            <h2 id="gallery-heading">The Portfolio</h2>
+          </div>
+          <p class="section-lead" id="gallery-active-tagline">
+            Complete curated archive across landscapes, infrared, and light painting. Click any frame to inspect in full detail.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter portfolio by photography genre"></div>
+
+        <div class="masonry-grid" id="masonry-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Editorial About Teaser -->
+    <section class="section-pad teaser-band" aria-labelledby="teaser-heading">
+      <div class="container teaser-grid">
+        <div>
+          <span class="eyebrow">Behind the Lens</span>
+          <h2 class="visually-hidden" id="teaser-heading">About Thorpe Griner</h2>
+          <blockquote class="teaser-quote">
+            &ldquo;My favorite subjects are amazing landscapes and the occasional human model. Although in all honesty, the amazing landscapes usually make the best models! They never complain!&rdquo;
+          </blockquote>
+          <p class="section-lead">
+            Based in Denton, Texas, Thorpe Griner travels across the American Southwest and beyond in pursuit of rare atmospheric light, storm fronts, and nocturnal storytelling.
+          </p>
+          <div class="hero-actions" style="margin-top: 1.75rem;">
+            <a href="about.html" class="btn btn-primary">Read Full Story</a>
+            <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="portrait-frame reveal-on-scroll">
+          <img
+            src="assets/images/avatar.jpg"
+            alt="Thorpe Griner, Texas-based landscape and conceptual photographer"
+            loading="lazy"
+            width="600"
+            height="600"
+          >
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Thorpeland Photography</strong> &middot; &copy; Thorpe Griner &middot; Denton, Texas &middot; All photographs are protected by copyright.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Lightbox -->
+  <dialog id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightbox-counter">01 / 25</span>
+      <form method="dialog">
+        <button type="submit" class="lightbox-close" aria-label="Close lightbox">Close &times;</button>
+      </form>
+    </div>
+    <div class="lightbox-body">
+      <div class="lightbox-stage">
+        <button type="button" class="icon-btn lightbox-nav prev" id="lightbox-prev" aria-label="Previous photograph">&larr;</button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="icon-btn lightbox-nav next" id="lightbox-next" aria-label="Next photograph">&rarr;</button>
+      </div>
+      <div class="lightbox-details">
+        <div>
+          <span class="eyebrow" id="lightbox-genre">Landscapes</span>
+          <h1 id="lightbox-title">Title</h1>
+          <p class="lightbox-caption" id="lightbox-caption"></p>
+          <p class="lightbox-mood" id="lightbox-mood"></p>
+          <div class="lightbox-exif" id="lightbox-exif" hidden></div>
+        </div>
+        <div class="hero-actions">
+          <a id="lightbox-inquire" href="contact.html" class="btn btn-primary">Inquire About This Print</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/photos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

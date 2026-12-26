@@ -1,0 +1,25 @@
+# Exclude unused high-resolution raw camera originals (~1.75 GB)
+assets/images/*
+
+# Keep the 16 images actually referenced by the site
+!assets/images/01-endless.jpg
+!assets/images/02-the-journey.jpg
+!assets/images/06-world-burn.jpg
+!assets/images/07-enter-the-portal.jpg
+!assets/images/08-daughter-of-icarus.jpg
+!assets/images/09-spider-crossing.jpg
+!assets/images/10-magicians-assistant.jpg
+!assets/images/11-enter-the-canyon.jpg
+!assets/images/14-night-spectre.jpg
+!assets/images/15-night-stalker.jpg
+!assets/images/16-old-boathouse.jpg
+!assets/images/18-meeting-room.jpg
+!assets/images/19-the-big-view.jpg
+!assets/images/25-big-night-skies.jpg
+!assets/images/avatar.jpg
+!assets/images/hero-cover.jpg
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.tmp

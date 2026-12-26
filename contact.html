@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Print Inquiries — Thorpeland Photography</title>
+  <meta name="description" content="Inquire about fine art prints, portrait and light-painting sessions, or licensing with Thorpe Griner (Thorpeland Photography) in Denton, Texas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Thorpeland Photography Home">
+        <span>Thorpeland</span>
+        <span class="brand-sub">Photography</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Denton, Texas &middot; Worldwide Prints</span>
+        <h1 class="display-title" style="font-size: clamp(2.5rem, 5vw, 4.1rem); margin: 0.5rem 0 0.9rem;">
+          Get in Touch
+        </h1>
+        <p class="section-lead">
+          Whether you are collecting a fine art print, planning a conceptual light-painting portrait session, or licensing imagery for publication, send a note below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container contact-layout">
+        <aside class="info-panel" aria-label="Services and availability">
+          <div>
+            <span class="eyebrow">Services &amp; Availability</span>
+            <p style="margin: 0.5rem 0 0; color: var(--text);">
+              Based in <strong>Denton, Texas</strong> — available for commissions across Texas, the American Southwest, and travel assignments.
+            </p>
+          </div>
+
+          <div>
+            <span class="eyebrow">Services</span>
+            <ul class="service-list" style="margin-top: 0.75rem;">
+              <li>
+                <strong>Fine Art Prints</strong>
+                <span>Archival gallery prints of any landscape, infrared, or storm work in the portfolio. <strong style="display: inline; font-weight: 700; color: var(--accent); margin: 0;">(Coming Soon)</strong></span>
+              </li>
+              <li>
+                <strong>Light-Painting &amp; Conceptual Portraits</strong>
+                <span>Custom nocturnal sessions sculpted with fire, strobes, and luminous trails.</span>
+              </li>
+              <li>
+                <strong>Commercial &amp; Editorial Licensing</strong>
+                <span>High-resolution rights-managed licensing for publications and campaigns.</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <div class="form-card">
+          <form id="contact-form" method="POST" novalidate>
+            <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your Name</label>
+                <span id="name-hint" class="hint">First and last name</span>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  autocomplete="name"
+                  aria-describedby="name-hint"
+                  data-error="name-error"
+                >
+                <div id="name-error" class="error-msg">
+                  <span role="img" aria-label="Error">&#10060;</span> Please enter your name.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="email">Email Address</label>
+                <span id="email-hint" class="hint">Format: you@example.com</span>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  aria-describedby="email-hint"
+                  data-error="email-error"
+                >
+                <div id="email-error" class="error-msg">
+                  <span role="img" aria-label="Error">&#10060;</span> Enter an email address in the format you@example.com.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inquiry-type">Inquiry Type</label>
+                <select
+                  id="inquiry-type"
+                  name="inquiryType"
+                  required
+                  data-error="type-error"
+                >
+                  <option value="">Select an option&hellip;</option>
+                  <option value="Fine Art Print">Fine Art Print</option>
+                  <option value="Portrait / Light-Painting Session">Portrait / Light-Painting Session</option>
+                  <option value="Commercial &amp; Licensing">Commercial &amp; Licensing</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+                <div id="type-error" class="error-msg">
+                  <span role="img" aria-label="Error">&#10060;</span> Please choose an inquiry type.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="subject">Print Title or Project Reference <span style="font-weight: 400; color: var(--text-muted);">(Optional)</span></label>
+                <span id="subject-hint" class="hint">E.g. Daughter of Icarus, size preference, or shoot location</span>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  aria-describedby="subject-hint"
+                >
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <span id="message-hint" class="hint">At least 10 characters with details about your request</span>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  minlength="10"
+                  aria-describedby="message-hint"
+                  data-error="message-error"
+                ></textarea>
+                <div id="message-error" class="error-msg">
+                  <span role="img" aria-label="Error">&#10060;</span> Please write a message of at least 10 characters.
+                </div>
+              </div>
+
+              <div id="form-error" class="form-error" role="alert" hidden>
+                We could not send your inquiry right now. Please try again in a moment.
+              </div>
+
+              <div>
+                <button type="submit" id="submit-btn" class="btn btn-primary">Send Inquiry</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="form-success" class="form-success" hidden tabindex="-1">
+            <span class="eyebrow">Inquiry Received</span>
+            <h2>Thank you, <span id="success-name"></span>.</h2>
+            <p id="success-summary" style="color: var(--text-muted); margin: 0 0 1.5rem;"></p>
+            <button type="button" id="reset-form-btn" class="btn btn-ghost">Send Another Inquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Thorpeland Photography</strong> &middot; &copy; Thorpe Griner &middot; Denton, Texas &middot; All photographs are protected by copyright.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/photos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
